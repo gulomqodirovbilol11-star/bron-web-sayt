@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBER REALM - Kompyuter klubi onlayn bron tizimi</title>
+  
+  <!-- Google Fonts: Orbitron (gaming/cyber) & Plus Jakarta Sans (zamonaviy toza matn) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Asosiy CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER & NAVBAR ==================== -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+            <path d="M6 12h4m-2-2v4m7-3a1 1 0 1 0 0 .01M17 13a1 1 0 1 0 0 .01"></path>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">CYBER<span>REALM</span></span>
+          <span class="logo-subtitle">Gaming & eSports Club</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#zal-sxemasi" class="nav-link active">Zal sxemasi</a>
+        <a href="#narxlar" class="nav-link">Narxlar & Zonalar</a>
+        <a href="#biz-haqimizda" class="nav-link">Klub haqida</a>
+        <a href="#mening-bronlarim" class="nav-link nav-bookings-link">
+          <span>Faol bronlar</span>
+          <span class="bookings-badge" id="headerBookingsCount">0</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="soundToggleBtn" class="icon-btn" title="Ovoz effektlarini yoqish/o'chirish">
+          <svg id="soundOnIcon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+          <svg id="soundOffIcon" class="hidden" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+        <a href="tel:+998712005544" class="btn btn-outline btn-tel">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>(71) 200-55-44</span>
+        </a>
+        <a href="#zal-sxemasi" class="btn btn-primary btn-glow">Joy band qilish</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero-section">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles"></div>
+    <div class="container hero-container">
+      
+      <div class="hero-badge">
+        <span class="live-dot"></span>
+        <span>ONLAYN BRON TIZIMI FAOL</span>
+      </div>
+
+      <h1 class="hero-title">
+        CYBER <span class="text-gradient">REALM</span> GAMING LOUNGE
+      </h1>
+      
+      <p class="hero-subtitle">
+        Toshkentdagi eng zamonaviy kompyuter klubi. O'zingizga qulay vaqtni tanlang, 
+        kompyuterni bir bosishda bron qiling va navbatsiz o'yinga kiring!
+      </p>
+
+      <!-- Tezkor klub xususiyatlari kartochkalari -->
+      <div class="hero-club-info-grid">
+        <div class="info-card">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+          </div>
+          <div>
+            <span class="info-label">Standart narx</span>
+            <strong class="info-value text-accent">15 000 so'm / soat</strong>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </div>
+          <div>
+            <span class="info-label">VIP Zal narxi</span>
+            <strong class="info-value text-gold">25 000 so'm / soat</strong>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <div>
+            <span class="info-label">Ish tartibi</span>
+            <strong class="info-value">24/7 Tunu-kun</strong>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div>
+            <span class="info-label">Manzilimiz</span>
+            <strong class="info-value">Bunyodkor ko'ch. 15 (M.Ulug'bek)</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Real-time holat statistikasi -->
+      <div class="live-stats-bar">
+        <div class="stat-item">
+          <span class="stat-number" id="statTotalPcs">19</span>
+          <span class="stat-desc">Jami kompyuterlar</span>
+        </div>
+        <div class="stat-separator"></div>
+        <div class="stat-item">
+          <span class="stat-number text-success" id="statAvailablePcs">17</span>
+          <span class="stat-desc">Ayni vaqtda bo'sh</span>
+        </div>
+        <div class="stat-separator"></div>
+        <div class="stat-item">
+          <span class="stat-number text-danger" id="statBusyPcs">2</span>
+          <span class="stat-desc">Band qilingan</span>
+        </div>
+        <div class="stat-separator"></div>
+        <div class="stat-item">
+          <span class="stat-number text-accent" id="statActiveBookingsCount">3</span>
+          <span class="stat-desc">Saqlangan bronlar</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== VAQT TANLASH VA KALKULYATOR PANELI ==================== -->
+  <section class="booking-control-section" id="bookingControls">
+    <div class="container">
+      <div class="control-panel">
+        <div class="panel-header">
+          <div class="panel-title-wrap">
+            <span class="step-num">1</span>
+            <div>
+              <h2 class="panel-title">O'ynash vaqtini tanlang</h2>
+              <p class="panel-sub">Vaqtni belgilashingiz bilan zal sxemasi avtomatik yangilanadi va bo'sh joylar ko'rinadi</p>
+            </div>
+          </div>
+          <!-- Tezkor sana tugmalari -->
+          <div class="quick-date-buttons">
+            <button type="button" class="btn btn-chip active" id="btnDateToday">Bugun</button>
+            <button type="button" class="btn btn-chip" id="btnDateTomorrow">Ertaga</button>
+          </div>
+        </div>
+
+        <div class="controls-grid">
+          <!-- 1. Sana tanlash -->
+          <div class="form-group">
+            <label for="filterDate" class="control-label">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>Kunni tanlang</span>
+            </label>
+            <input type="date" id="filterDate" class="form-control">
+          </div>
+
+          <!-- 2. Boshlanish soati -->
+          <div class="form-group">
+            <label for="filterStartTime" class="control-label">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>Boshlanish soati</span>
+            </label>
+            <select id="filterStartTime" class="form-control">
+              <!-- JS orqali 24 soatlik ro'yxat to'ldiriladi -->
+            </select>
+          </div>
+
+          <!-- 3. Necha soat o'ynash -->
+          <div class="form-group">
+            <label for="filterDuration" class="control-label">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 8v4l3 3"></path>
+                <circle cx="12" cy="12" r="9"></circle>
+              </svg>
+              <span>O'yin davomiyligi</span>
+            </label>
+            <div class="duration-selector">
+              <button type="button" class="duration-step-btn" id="btnDurationMinus">-</button>
+              <select id="filterDuration" class="form-control duration-select">
+                <option value="1">1 soat</option>
+                <option value="2" selected>2 soat</option>
+                <option value="3">3 soat</option>
+                <option value="4">4 soat</option>
+                <option value="5">5 soat</option>
+                <option value="8">8 soat (Paket)</option>
+              </select>
+              <button type="button" class="duration-step-btn" id="btnDurationPlus">+</button>
+            </div>
+          </div>
+
+          <!-- 4. Zal turi bo'yicha filter -->
+          <div class="form-group">
+            <label for="filterZone" class="control-label">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              <span>Zonani saralash</span>
+            </label>
+            <select id="filterZone" class="form-control">
+              <option value="all">Barcha zonalar (Hammasi)</option>
+              <option value="standard">Oddiy zal (15 000 so'm/s)</option>
+              <option value="vip">VIP zal (25 000 so'm/s)</option>
+              <option value="bootcamp">Bootcamp Pro (35 000 so'm/s)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Real-Time Kalkulyator Xulosasi -->
+        <div class="calculator-summary-box">
+          <div class="calc-time-interval">
+            <div class="calc-tag">Tanlangan vaqt oralig'i:</div>
+            <div class="calc-highlight">
+              <span id="calcDateDisplay">Bugun, 4-noyabr</span> | 
+              <span id="calcTimeRangeDisplay" class="text-accent">17:00 dan 19:00 gacha (2 soat)</span>
+            </div>
+          </div>
+
+          <div class="calc-pricing-breakdown">
+            <div class="price-chip">
+              <span class="chip-title">Oddiy zal:</span>
+              <span class="chip-rate" id="calcStandardTotal">30 000 so'm</span>
+              <span class="chip-detail">(15 000 × <span class="calcHoursSpan">2</span>s)</span>
+            </div>
+            <div class="price-chip vip-chip">
+              <span class="chip-title">VIP zal:</span>
+              <span class="chip-rate" id="calcVipTotal">50 000 so'm</span>
+              <span class="chip-detail">(25 000 × <span class="calcHoursSpan">2</span>s)</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ZAL SXEMASI (FLOOR PLAN) ==================== -->
+  <section class="floorplan-section" id="zal-sxemasi">
+    <div class="container">
+      
+      <div class="section-header-row">
+        <div>
+          <div class="section-tag"><span class="step-num">2</span> VIZUAL ZAL XARITASI</div>
+          <h2 class="section-title">O'zingizga yoqqan kompyuterni tanlang</h2>
+          <p class="section-desc">Bo'sh (yashil) kompyuter ustiga bosing va o'z joyingizni zudlik bilan bron qiling.</p>
+        </div>
+
+        <!-- Holat shartli belgilari (Legend) -->
+        <div class="legend-box">
+          <div class="legend-item">
+            <span class="status-indicator available"></span>
+            <span>Bo'sh (Mavjud)</span>
+          </div>
+          <div class="legend-item">
+            <span class="status-indicator busy"></span>
+            <span>Band qilingan</span>
+          </div>
+          <div class="legend-item">
+            <span class="status-indicator vip-ind"></span>
+            <span>VIP / Pro Zona</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kiberklub Zali Sxemasi -->
+      <div class="arena-layout">
+        
+        <!-- Yuqori qism: Administrator / Reception & Main Screen -->
+        <div class="arena-stage-bar">
+          <div class="stage-screen">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+            <span>ADMINISTRATOR & RETSEPSIYA • KATTA MONITOR EKRANI</span>
+          </div>
+        </div>
+
+        <!-- VIP & Bootcamp Xonalari Bloki -->
+        <div class="zone-block zone-vip-wrapper" id="vipZoneWrapper">
+          <div class="zone-header">
+            <div class="zone-badge vip-badge">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              <span>VIP LOUNGE & BOOTCAMP ZONASI (25 000 - 35 000 SO'M / SOAT)</span>
+            </div>
+            <div class="zone-desc">Ultra 2K / 360Hz monitorlar, DXRacer kreslolari, RTX 4080/4090, individual sovutish tizimi</div>
+          </div>
+
+          <div class="pcs-grid vip-grid" id="vipPcsContainer">
+            <!-- JavaScript dinamik yaratadi -->
+          </div>
+        </div>
+
+        <!-- Koridor / O'tish yo'lagi vizuali -->
+        <div class="arena-walkway">
+          <span>O' T I S H   Y O' L A G I   ( M A I N   A I S L E )</span>
+        </div>
+
+        <!-- Standart Zal Bloki -->
+        <div class="zone-block zone-standard-wrapper" id="standardZoneWrapper">
+          <div class="zone-header">
+            <div class="zone-badge standard-badge">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+              <span>ASOSIY ARENA • ODDIY ZAL (15 000 SO'M / SOAT)</span>
+            </div>
+            <div class="zone-desc">i5-13400F, RTX 4060, 240Hz AOC monitorlar, HyperX o'yin to'plami</div>
+          </div>
+
+          <div class="pcs-grid standard-grid" id="standardPcsContainer">
+            <!-- JavaScript dinamik yaratadi -->
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FAOL BRONLAR RO'YXATI (MENING BRONLARIM) ==================== -->
+  <section class="my-bookings-section" id="mening-bronlarim">
+    <div class="container">
+      
+      <div class="bookings-header-flex">
+        <div>
+          <div class="section-tag">MA'LUMOTLAR BAZASI (LOCALSTORAGE)</div>
+          <h2 class="section-title">Faol bronlar ro'yxati</h2>
+          <p class="section-desc">Barcha amalga oshirilgan bronlar shu yerda saqlanadi. Istalgan vaqtda kvitansiyani ko'rishingiz yoki bekor qilishingiz mumkin.</p>
+        </div>
+
+        <div class="bookings-actions-toolbar">
+          <div class="search-booking-wrap">
+            <input type="text" id="bookingSearchInput" class="form-control" placeholder="Ism yoki telefon bo'yicha qidirish...">
+          </div>
+          <button id="btnResetDemo" class="btn btn-outline btn-sm" title="Ko'rgazmali test ma'lumotlarini tiklash">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 4 23 10 17 10"></polyline>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+            </svg>
+            <span>Demoni qaytarish</span>
+          </button>
+          <button id="btnClearAllBookings" class="btn btn-danger-outline btn-sm" title="Barcha bronlarni o'chirish">
+            <span>Hammasini tozalash</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Bronlar kartochkalari konteyneri -->
+      <div class="bookings-cards-grid" id="bookingsCardsContainer">
+        <!-- JS orqali to'ldiriladi yoki bo'sh xabar chiqadi -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== NARXLAR VA XUSUSIYATLAR ==================== -->
+  <section class="pricing-features-section" id="narxlar">
+    <div class="container">
+      
+      <div class="text-center-block">
+        <div class="section-tag">ZONALAR VA QULAYLIKLAR</div>
+        <h2 class="section-title">Har bir o'yinchi uchun eng qulay sharoit</h2>
+        <p class="section-desc">Bizning klubda eng so'nggi avlod kompyuterlari, yuqori tezlikdagi optik internet va qulay ergonomik kreslolar mavjud.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Standart Card -->
+        <div class="pricing-card">
+          <div class="pricing-badge">STANDART</div>
+          <h3 class="pricing-title">Oddiy zal</h3>
+          <div class="pricing-price">
+            <span class="price-val">15 000</span>
+            <span class="price-cur">so'm / soat</span>
+          </div>
+          <p class="pricing-desc">Do'stlar bilan ommaviy o'yinlar, CS2, Dota 2 va Valorant uchun a'lo darajadagi tanlov.</p>
+          <ul class="pricing-features-list">
+            <li><strong>CPU:</strong> Intel Core i5-13400F</li>
+            <li><strong>GPU:</strong> NVIDIA RTX 4060 8GB</li>
+            <li><strong>Monitor:</strong> 25" AOC 240Hz IPS 1ms</li>
+            <li><strong>RAM:</strong> 16GB DDR5 5600MHz</li>
+            <li><strong>Periferiya:</strong> HyperX Cloud II + Logitech G102</li>
+            <li><strong>Kreslo:</strong> Ergonomik o'yin kreslosi</li>
+          </ul>
+          <a href="#zal-sxemasi" class="btn btn-outline full-width">Oddiy zalga bron qilish</a>
+        </div>
+
+        <!-- VIP Card (Highlighted) -->
+        <div class="pricing-card card-popular">
+          <div class="popular-ribbon">ENG OMMABOP</div>
+          <div class="pricing-badge vip-badge">VIP LOUNGE</div>
+          <h3 class="pricing-title">VIP Premium zal</h3>
+          <div class="pricing-price">
+            <span class="price-val">25 000</span>
+            <span class="price-cur">so'm / soat</span>
+          </div>
+          <p class="pricing-desc">Maksimal qulaylik, 2K o'ta tiniq monitor va yuqori kadrlar tezligini xush ko'ruvchilar uchun.</p>
+          <ul class="pricing-features-list">
+            <li><strong>CPU:</strong> Intel Core i7-14700KF</li>
+            <li><strong>GPU:</strong> NVIDIA RTX 4080 Super 16GB</li>
+            <li><strong>Monitor:</strong> 27" ASUS ROG 280Hz 2K IPS</li>
+            <li><strong>RAM:</strong> 32GB DDR5 6400MHz</li>
+            <li><strong>Periferiya:</strong> SteelSeries Arctis Pro + Superlight</li>
+            <li><strong>Kreslo:</strong> DXRacer Racing Series Premium</li>
+            <li><strong>Qo'shimcha:</strong> Shaxsiy sovutish va sokin xona</li>
+          </ul>
+          <a href="#zal-sxemasi" class="btn btn-primary btn-glow full-width">VIP zalga bron qilish</a>
+        </div>
+
+        <!-- Bootcamp Card -->
+        <div class="pricing-card">
+          <div class="pricing-badge pro-badge">PRO BOOTCAMP</div>
+          <h3 class="pricing-title">Streamer & Jamoa</h3>
+          <div class="pricing-price">
+            <span class="price-val">35 000</span>
+            <span class="price-cur">so'm / soat</span>
+          </div>
+          <p class="pricing-desc">Professional kibersport jamoalari va jonli efir qiluvchi strimerlar uchun mo'ljallangan xona.</p>
+          <ul class="pricing-features-list">
+            <li><strong>CPU:</strong> AMD Ryzen 9 7950X3D</li>
+            <li><strong>GPU:</strong> NVIDIA RTX 4090 24GB Extreme</li>
+            <li><strong>Monitor:</strong> 360Hz BenQ ZOWIE XL2566K DyAc+</li>
+            <li><strong>RAM:</strong> 64GB DDR5 6000MHz</li>
+            <li><strong>Mikrofon:</strong> Shure SM7B + GoXLR Audio</li>
+            <li><strong>Kreslo:</strong> DXRacer Master Series</li>
+          </ul>
+          <a href="#zal-sxemasi" class="btn btn-outline full-width">Bootcampga bron qilish</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== KLUB HAQIDA & MANZIL ==================== -->
+  <section class="about-section" id="biz-haqimizda">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-info">
+          <div class="section-tag">CYBER REALM HAQIDA</div>
+          <h2 class="section-title">Kibersport muhitiga xush kelibsiz!</h2>
+          <p class="about-text">
+            "CYBER REALM" kompyuter klubi — shunchaki kompyuter zali emas, balki geymerlar va kibersportchilar uchun Toshkentdagi haqiqiy zamonaviy maskandir. 
+            Bizda doimiy 1 Gbit/s optik internet, uzluksiz elektr ta'minoti (UPS va generator), toza va salqin havo hamda mazali bar va oshxona mavjud.
+          </p>
+
+          <div class="about-perks-list">
+            <div class="perk-item">
+              <div class="perk-icon">⚡</div>
+              <div>
+                <strong>1 Gbit/s Ping 1ms Internet</strong>
+                <p>O'yinlarda hech qanday lag yoki kechikishsiz o'ynang</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon">🍕</div>
+              <div>
+                <strong>Gamer Bar & Fast Food</strong>
+                <p>Energetik ichimliklar, burgerlar, kofe va pitsalar to'g'ridan-to'g'ri stolingizga yetkaziladi</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon">🛡️</div>
+              <div>
+                <strong>Kafolatlangan bron tizimi</strong>
+                <p>Bron qilgan vaqtingizda kompyuter siz uchun 100% zaxiralangan bo'ladi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="club-contacts-card">
+          <h3 class="contacts-card-title">Bizning Manzil va Kontaktlar</h3>
+          
+          <div class="contact-row">
+            <span class="contact-lbl">Manzil:</span>
+            <span class="contact-val">Toshkent sh., Chilonzor tumani, Bunyodkor ko'chasi 15-uy</span>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-lbl">Mo'ljal:</span>
+            <span class="contact-val">"Mirzo Ulug'bek" metro bekati yaqinida</span>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-lbl">Ish vaqti:</span>
+            <span class="contact-val text-success">24/7 (Har kuni dam olish kunisiz)</span>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-lbl">Telefon raqam:</span>
+            <span class="contact-val"><a href="tel:+998712005544" class="text-accent">+998 (71) 200-55-44</a></span>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-lbl">Telegram / Bot:</span>
+            <span class="contact-val">@cyberrealm_uz</span>
+          </div>
+
+          <div class="contact-map-banner">
+            <div class="map-inner">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Toshkent, Chilonzor, Bunyodkor shoh ko'chasi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <div class="logo-title">CYBER<span>REALM</span></div>
+        <p class="footer-copy">© 2026 CYBER REALM. Barcha huquqlar himoyalangan. O'quv loyihasi (Frontend Vanilla JS & LocalStorage).</p>
+      </div>
+      <div class="footer-right">
+        <span class="footer-badge">HTML5 • CSS3 • Vanilla JavaScript • LocalStorage DB</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL: BRON QILISH SHAKLI ==================== -->
+  <div class="modal-overlay" id="bookingModalOverlay">
+    <div class="modal-window booking-modal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+      <button class="modal-close-btn" id="btnCloseBookingModal" aria-label="Yopish">&times;</button>
+      
+      <div class="modal-header">
+        <div class="modal-icon-wrap">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+        </div>
+        <div>
+          <h3 class="modal-title" id="bookingModalTitle">Kompyuterni bron qilish</h3>
+          <p class="modal-subtitle">Quyidagi maydonlarni to'ldirib, joyni tasdiqlang</p>
+        </div>
+      </div>
+
+      <!-- Tanlangan Kompyuter Xulosasi -->
+      <div class="selected-pc-summary-card">
+        <div class="summary-top-row">
+          <div>
+            <span class="pc-badge-tag" id="modalPcZoneBadge">Oddiy zal</span>
+            <h4 class="pc-modal-num" id="modalPcNumber">PC-05</h4>
+          </div>
+          <div class="text-right">
+            <span class="summary-rate-lbl">Soatlik stavka:</span>
+            <div class="summary-rate-val text-accent" id="modalPcRate">15 000 so'm / s</div>
+          </div>
+        </div>
+
+        <div class="pc-modal-specs" id="modalPcSpecs">
+          <span>RTX 4060 • i5-13400F • 240Hz AOC • 16GB RAM</span>
+        </div>
+
+        <!-- Vaqt va hisob-kitob -->
+        <div class="modal-time-calc-banner">
+          <div class="time-block">
+            <span class="time-label">Sana:</span>
+            <strong id="modalDateVal">2026-11-04</strong>
+          </div>
+          <div class="time-block">
+            <span class="time-label">Vaqt oralig'i:</span>
+            <strong class="text-accent" id="modalTimeRangeVal">17:00 dan 19:00 gacha (2 soat)</strong>
+          </div>
+          <div class="time-block highlight-total">
+            <span class="time-label">Jami summa:</span>
+            <strong class="text-glow-success" id="modalTotalPriceVal">30 000 so'm</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bron shakli (Form) -->
+      <form id="bookingForm" class="booking-form" novalidate>
+        <!-- Foydalanuvchi ismi -->
+        <div class="form-group">
+          <label for="inputCustomerName" class="form-label">
+            Ism va familiyangiz <span class="required-mark">*</span>
+          </label>
+          <div class="input-icon-wrap">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <input type="text" id="inputCustomerName" class="form-control with-icon" placeholder="Masalan: Sardor Aliyev" required>
+          </div>
+          <small class="field-error-msg" id="nameErrorMsg"></small>
+        </div>
+
+        <!-- Telefon raqami -->
+        <div class="form-group">
+          <label for="inputCustomerPhone" class="form-label">
+            Telefon raqamingiz <span class="required-mark">*</span>
+          </label>
+          <div class="input-icon-wrap">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <input type="tel" id="inputCustomerPhone" class="form-control with-icon" placeholder="+998 (90) 123-45-67" required>
+          </div>
+          <small class="field-helper-msg">O'zbekiston raqamlari (+998)</small>
+          <small class="field-error-msg" id="phoneErrorMsg"></small>
+        </div>
+
+        <!-- Qo'shimcha istak / Izoh (ixtiyoriy) -->
+        <div class="form-group">
+          <label for="inputCustomerNotes" class="form-label">Qo'shimcha istaklar (ixtiyoriy)</label>
+          <input type="text" id="inputCustomerNotes" class="form-control" placeholder="Masalan: CS2, Dota 2 o'rnatilgan bo'lsin">
+        </div>
+
+        <!-- To'lov haqida eslatma -->
+        <div class="payment-note-box">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+          <span>To'lov klubga kelganingizda amalga oshiriladi (Naqd, Payme, Click yoki Uzum). Hech qanday oldindan to'lov talab qilinmaydi.</span>
+        </div>
+
+        <!-- Tugmalar -->
+        <div class="modal-actions-row">
+          <button type="button" class="btn btn-outline" id="btnCancelBookingModal">Ortga qaytish</button>
+          <button type="submit" class="btn btn-primary btn-glow" id="btnConfirmBooking">
+            <span>Bronni tasdiqlash</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: KVITANSIYA / CHEK ==================== -->
+  <div class="modal-overlay" id="receiptModalOverlay">
+    <div class="modal-window receipt-modal" role="dialog" aria-modal="true">
+      <button class="modal-close-btn" id="btnCloseReceiptModal" aria-label="Yopish">&times;</button>
+      
+      <!-- Chop etish uchun maxsus chek konteyneri -->
+      <div class="receipt-paper" id="printableReceipt">
+        
+        <div class="receipt-header">
+          <div class="receipt-badge-status">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>BRON TASDIQLANDI</span>
+          </div>
+          <h3 class="receipt-club-name">CYBER REALM</h3>
+          <p class="receipt-club-sub">GAMING & ESPORTS LOUNGE</p>
+          <p class="receipt-club-address">Toshkent, Chilonzor, Bunyodkor 15-uy</p>
+          <p class="receipt-club-phone">Tel: +998 (71) 200-55-44</p>
+        </div>
+
+        <div class="receipt-divider"></div>
+
+        <div class="receipt-info-grid">
+          <div class="receipt-row">
+            <span class="rc-label">Kvitansiya raqami:</span>
+            <strong class="rc-value text-accent" id="rcId">#CR-78491</strong>
+          </div>
+          <div class="receipt-row">
+            <span class="rc-label">Bron qilingan sana:</span>
+            <span class="rc-value" id="rcCreatedAt">04.11.2026, 15:30</span>
+          </div>
+          <div class="receipt-row">
+            <span class="rc-label">Mijoz:</span>
+            <strong class="rc-value" id="rcCustomerName">Jasur Rahimov</strong>
+          </div>
+          <div class="receipt-row">
+            <span class="rc-label">Telefon:</span>
+            <span class="rc-value" id="rcCustomerPhone">+998 (90) 123-45-67</span>
+          </div>
+        </div>
+
+        <div class="receipt-divider"></div>
+
+        <!-- O'yin ma'lumotlari -->
+        <div class="receipt-pc-box">
+          <div class="rc-pc-head">
+            <span class="rc-pc-num" id="rcPcNumber">PC-05</span>
+            <span class="rc-pc-zone" id="rcPcZone">ODDIY ZAL (STANDARD)</span>
+          </div>
+          <div class="rc-pc-specs" id="rcPcSpecs">Intel i5-13400F • RTX 4060 • 240Hz AOC</div>
+        </div>
+
+        <div class="receipt-info-grid">
+          <div class="receipt-row">
+            <span class="rc-label">O'yin kuni:</span>
+            <strong class="rc-value" id="rcPlayDate">2026-11-04</strong>
+          </div>
+          <div class="receipt-row">
+            <span class="rc-label">Vaqt oralig'i:</span>
+            <strong class="rc-value text-accent" id="rcPlayTimeRange">17:00 - 19:00</strong>
+          </div>
+          <div class="receipt-row">
+            <span class="rc-label">O'yin davomiyligi:</span>
+            <span class="rc-value" id="rcDuration">2 soat</span>
+          </div>
+          <div class="receipt-row">
+            <span class="rc-label">Soatlik narxi:</span>
+            <span class="rc-value" id="rcHourlyRate">15 000 so'm</span>
+          </div>
+        </div>
+
+        <div class="receipt-divider dashed"></div>
+
+        <!-- Jami To'lov -->
+        <div class="receipt-total-row">
+          <span class="total-label">JAMI TO'LANADI:</span>
+          <span class="total-amount" id="rcTotalAmount">30 000 so'm</span>
+        </div>
+
+        <div class="receipt-payment-status">
+          <span>Holati: <strong>Klubda to'lanadi (Naqd / Payme / Click)</strong></span>
+        </div>
+
+        <!-- Barcode / QR vizual -->
+        <div class="receipt-qr-wrap">
+          <svg class="barcode-svg" viewBox="0 0 200 45" width="100%" height="45">
+            <rect x="0" y="0" width="3" height="40" fill="#fff"/>
+            <rect x="5" y="0" width="2" height="40" fill="#fff"/>
+            <rect x="9" y="0" width="6" height="40" fill="#fff"/>
+            <rect x="18" y="0" width="2" height="40" fill="#fff"/>
+            <rect x="23" y="0" width="4" height="40" fill="#fff"/>
+            <rect x="30" y="0" width="1" height="40" fill="#fff"/>
+            <rect x="34" y="0" width="5" height="40" fill="#fff"/>
+            <rect x="42" y="0" width="3" height="40" fill="#fff"/>
+            <rect x="48" y="0" width="2" height="40" fill="#fff"/>
+            <rect x="53" y="0" width="6" height="40" fill="#fff"/>
+            <rect x="62" y="0" width="3" height="40" fill="#fff"/>
+            <rect x="68" y="0" width="1" height="40" fill="#fff"/>
+            <rect x="72" y="0" width="4" height="40" fill="#fff"/>
+            <rect x="79" y="0" width="7" height="40" fill="#fff"/>
+            <rect x="89" y="0" width="2" height="40" fill="#fff"/>
+            <rect x="94" y="0" width="5" height="40" fill="#fff"/>
+            <rect x="102" y="0" width="3" height="40" fill="#fff"/>
+            <rect x="108" y="0" width="1" height="40" fill="#fff"/>
+            <rect x="112" y="0" width="4" height="40" fill="#fff"/>
+            <rect x="119" y="0" width="6" height="40" fill="#fff"/>
+            <rect x="128" y="0" width="2" height="40" fill="#fff"/>
+            <rect x="133" y="0" width="5" height="40" fill="#fff"/>
+            <rect x="141" y="0" width="2" height="40" fill="#fff"/>
+            <rect x="146" y="0" width="6" height="40" fill="#fff"/>
+            <rect x="155" y="0" width="3" height="40" fill="#fff"/>
+            <rect x="161" y="0" width="2" height="40" fill="#fff"/>
+            <rect x="166" y="0" width="5" height="40" fill="#fff"/>
+            <rect x="174" y="0" width="2" height="40" fill="#fff"/>
+            <rect x="179" y="0" width="4" height="40" fill="#fff"/>
+            <rect x="186" y="0" width="7" height="40" fill="#fff"/>
+            <rect x="196" y="0" width="3" height="40" fill="#fff"/>
+          </svg>
+          <span class="barcode-text" id="rcBarcodeText">CR-2026-BOOKING</span>
+        </div>
+
+        <p class="receipt-footer-msg">Iltimos, belgilangan vaqtdan 10 daqiqa oldin yetib keling. O'yiningiz maroqli o'tsin!</p>
+      </div>
+
+      <!-- Kvitansiya tugmalari -->
+      <div class="receipt-actions-row">
+        <button type="button" class="btn btn-outline" id="btnPrintReceipt">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Kvitansiyani chop etish</span>
+        </button>
+        <button type="button" class="btn btn-primary" id="btnReceiptDone">Tushunarli / Yopish</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: BEKOR QILISH TASDIQLASH ==================== -->
+  <div class="modal-overlay" id="confirmCancelModalOverlay">
+    <div class="modal-window confirm-modal" role="dialog" aria-modal="true">
+      <div class="confirm-icon-box">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+      </div>
+      <h3 class="confirm-title">Bronni bekor qilmoqchimisiz?</h3>
+      <p class="confirm-desc" id="confirmCancelDetails">
+        Ushbu bron bekor qilinsa, kompyuter boshqa mijozlar uchun darhol bo'shatiladi.
+      </p>
+      <div class="modal-actions-row">
+        <button type="button" class="btn btn-outline" id="btnDismissCancelConfirm">Yo'q, qolsin</button>
+        <button type="button" class="btn btn-danger" id="btnExecuteCancelConfirm">Ha, bekor qilinsin</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST XABARNOMALAR KONTEYNERI ==================== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Skriptlar -->
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
